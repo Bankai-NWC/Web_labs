@@ -1,0 +1,56 @@
+@use '../index' as ui;
+
+.contact-form {
+  @include ui.card-surface;
+  padding: var(--space-4);
+  max-width: 560px;
+  display: grid;
+  gap: var(--space-3);
+
+  &__item {
+    display: grid;
+    gap: var(--space-1);
+  }
+
+  &__label {
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+
+  &__input,
+  &__textarea {
+    width: 100%;
+    padding: 0.55rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-1);
+    background: var(--surface);
+    color: var(--fg);
+    font: inherit;
+
+    &:focus {
+      outline: none;
+      border-color: var(--brand);
+      box-shadow: 0 0 0 3px rgba(0, 43, 92, 0.12);
+    }
+  }
+
+  &__textarea {
+    min-height: 110px;
+    resize: vertical;
+  }
+
+  &__button {
+    justify-self: start;
+    padding: 0.55rem 0.95rem;
+    border: none;
+    border-radius: var(--radius-1);
+    background: var(--brand);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:hover {
+      background: var(--brand-600);
+    }
+  }
+}

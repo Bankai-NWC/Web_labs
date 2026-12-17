@@ -1,0 +1,47 @@
+@use '../index' as ui;
+
+:root {
+  --brand: #{ui.$brand};
+  --brand-600: #{ui.$brand-600};
+  --brand-100: #{ui.$brand-100};
+
+  --fg: #{ui.$fg};
+  --fg-muted: #{ui.$fg-muted};
+  --bg: #{ui.$bg};
+  --surface: #{ui.$surface};
+  --border: #{ui.$border};
+
+  --space-1: #{ui.rem(4)};
+  --space-2: #{ui.rem(8)};
+  --space-3: #{ui.rem(12)};
+  --space-4: #{ui.rem(16)};
+  --space-6: #{ui.rem(24)};
+  --space-8: #{ui.rem(32)};
+
+  --radius-1: #{ui.$radius-1};
+  --radius-2: #{ui.$radius-2};
+  --shadow-1: #{ui.$shadow-1};
+}
+
+body {
+  font-family: ui.$font-sans;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--fg);
+  background: var(--bg);
+}
+
+a {
+  color: var(--brand);
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
