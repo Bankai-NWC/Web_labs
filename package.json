@@ -21,9 +21,11 @@
   },
   "homepage": "https://github.com/Bankai-NWC/Web_labs#readme",
   "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
     "autoprefixer": "^10",
     "postcss": "^8",
     "sass-embedded": "^1",
+    "tailwindcss": "^4.3.5",
     "vite": "^8",
     "vite-plugin-handlebars": "^2"
   }

@@ -1,6 +1,12 @@
+import { fileURLToPath } from 'node:url';
+import { dirname } from 'node:path';
 import { defineConfig } from 'vite';
 import { resolve } from 'node:path';
 import handlebars from 'vite-plugin-handlebars';
+import tailwindcss from '@tailwindcss/vite';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
 
 export default defineConfig({
   build: {
@@ -18,6 +24,7 @@ export default defineConfig({
     },
   },
   plugins: [
+    tailwindcss(),
     handlebars({
       partialDirectory: resolve(import.meta.dirname, 'src', 'partials'),
       context: {
