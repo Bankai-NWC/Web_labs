@@ -1,0 +1,56 @@
+@use '../index' as ui;
+
+.news-card {
+  @include ui.card-surface;
+  padding: var(--space-4);
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  gap: var(--space-3);
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(16, 24, 40, 0.12);
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 1.05rem;
+    color: var(--fg);
+  }
+
+  &__excerpt {
+    margin: 0;
+    color: var(--fg-muted);
+    font-size: 0.95rem;
+  }
+
+  &__meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    margin-top: var(--space-2);
+  }
+
+  &__date {
+    color: var(--fg-muted);
+    font-size: 0.85rem;
+  }
+
+  &__btn {
+    padding: 0.45rem 0.75rem;
+    border-radius: var(--radius-1);
+    background: var(--brand);
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.9rem;
+
+    &:hover {
+      background: var(--brand-600);
+      text-decoration: none;
+    }
+  }
+}

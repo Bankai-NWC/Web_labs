@@ -1,0 +1,11 @@
+.layout {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto 1fr auto;
+  grid-template-areas:
+    'header'
+    'sidenav'
+    'main'
+    'footer';
+}

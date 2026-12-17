@@ -1,0 +1,51 @@
+.footer {
+  grid-area: footer;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: var(--space-4);
+
+  &__inner {
+    max-width: 1200px;
+    margin-inline: auto;
+    display: grid;
+    gap: var(--space-3);
+    align-items: start;
+  }
+
+  &__text {
+    margin: 0;
+    color: var(--fg-muted);
+    font-size: 0.9rem;
+  }
+
+  &__group-name {
+    font-weight: 700;
+    color: var(--fg);
+  }
+
+  &__contacts {
+    font-style: normal;
+  }
+
+  &__contacts-title {
+    margin: 0 0 var(--space-2);
+    font-size: 1rem;
+    color: var(--fg);
+  }
+
+  &__contacts-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-1);
+    color: var(--fg-muted);
+    font-size: 0.95rem;
+  }
+
+  &__label {
+    color: var(--fg);
+    font-weight: 600;
+    margin-right: 0.25rem;
+  }
+}

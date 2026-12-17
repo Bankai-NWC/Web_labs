@@ -1,0 +1,38 @@
+@use '../index' as ui;
+
+.sidenav {
+  grid-area: sidenav;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: var(--space-4);
+  display: grid;
+  gap: var(--space-4);
+}
+
+.sidebar {
+  @include ui.card-surface;
+  padding: var(--space-4);
+
+  &__title {
+    margin: 0 0 var(--space-2);
+    font-size: 1rem;
+    color: var(--brand);
+  }
+
+  &__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-2);
+  }
+
+  &__item {
+    color: var(--fg-muted);
+    font-size: 0.95rem;
+  }
+
+  &__link {
+    color: var(--brand);
+  }
+}
